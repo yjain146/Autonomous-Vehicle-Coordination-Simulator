@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous Vehicle Simulation</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.js"></script>
+    <script defer src="vehicles.js"></script>
+    <script defer src="road.js"></script>
+    <script defer src="sketch.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🚗 Autonomous Vehicle Simulation</h1>
+    </header>
+
+    <main>
+        <div id="canvas-container"></div>
+
+        <aside class="controls">
+            <h2>Controls</h2>
+            <button onclick="restartSimulation()">🔄 Restart</button>
+            <label for="speedSlider">Speed:</label>
+            <input type="range" id="speedSlider" min="1" max="10" step="1">
+        </aside>
+    </main>
+
+    <footer>
+        <p>Developed for Autonomous Vehicle Research</p>
+    </footer>
+
+    <script>
+        function restartSimulation() {
+            location.reload();
+        }
+    </script>
+</body>
+</html>
